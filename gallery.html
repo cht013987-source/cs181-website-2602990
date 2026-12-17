@@ -1,1 +1,56 @@
-<!--Home page-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb &amp; Co. Bakery | Menu</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Crumb &amp; Co.</a>
+    <button id="menu-btn" type="button" aria-label="Toggle menu">Menu</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-btn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="menu-section">
+      <h1>Our menu</h1>
+      <p>Everything is baked fresh every morning. Search or pick a category.</p>
+
+      <div id="controls">
+        <label for="search">Search the menu</label>
+        <input type="text" id="search" placeholder="Try croissant or chocolate">
+
+        <div id="filters">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Cakes">Cakes</button>
+          <button type="button" class="filter-btn" data-category="Pastries">Pastries</button>
+          <button type="button" class="filter-btn" data-category="Bread">Bread</button>
+          <button type="button" class="filter-btn" data-category="Cookies">Cookies</button>
+        </div>
+      </div>
+
+      <p id="menu-status"></p>
+      <div id="menu-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Crumb &amp; Co. Bakery. All rights reserved.</p>
+    <p>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+  </footer>
+
+</body>
+</html>
