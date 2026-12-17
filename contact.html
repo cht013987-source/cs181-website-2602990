@@ -1,1 +1,69 @@
-<!--Home page-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crumb &amp; Co. Bakery | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Crumb &amp; Co.</a>
+    <button id="menu-btn" type="button" aria-label="Toggle menu">Menu</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-btn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="contact-section">
+      <h1>Contact us</h1>
+      <p>Want a custom cake or have a question? Send us a message and we will reply within a day.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="field">
+          <label for="topic">Reason for contact</label>
+          <select id="topic" name="topic" required>
+            <option value="">Choose one</option>
+            <option value="order">Place an order</option>
+            <option value="cake">Custom cake</option>
+            <option value="feedback">Feedback</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <p id="form-message" role="alert"></p>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Crumb &amp; Co. Bakery. All rights reserved.</p>
+    <p>Photos from <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.</p>
+  </footer>
+
+</body>
+</html>
