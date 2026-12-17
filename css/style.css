@@ -210,3 +210,53 @@ tbody tr:nth-child(even) {
 main section ul {
   padding-left: 1.25rem;
 }
+/* Contact form */
+form {
+  max-width: 500px;
+  padding: 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--primary);
+}
+
+#form-message {
+  min-height: 1.5rem;
+  font-weight: 600;
+}
+
+.error {
+  color: #c0392b;
+}
+
+.success {
+  color: #2e7d32;
+}
