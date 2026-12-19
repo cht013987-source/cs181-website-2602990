@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Chocolate Truffle Cake",
+    "category": "Cakes",
+    "price": 2200,
+    "image": "images/truffle-cake.jpg",
+    "description": "Dark chocolate sponge layered with rich ganache."
+  },
+  {
+    "id": 2,
+    "name": "Red Velvet Cake",
+    "category": "Cakes",
+    "price": 2400,
+    "image": "images/red-velvet.jpg",
+    "description": "Soft red sponge with cream cheese frosting."
+  },
+  {
+    "id": 3,
+    "name": "Butter Croissant",
+    "category": "Pastries",
+    "price": 250,
+    "image": "images/croissant.jpg",
+    "description": "Flaky, golden and baked fresh every morning."
+  },
+  {
+    "id": 4,
+    "name": "Almond Danish",
+    "category": "Pastries",
+    "price": 300,
+    "image": "images/danish.jpg",
+    "description": "Buttery pastry topped with toasted almonds."
+  },
+  {
+    "id": 5,
+    "name": "Sourdough Loaf",
+    "category": "Bread",
+    "price": 650,
+    "image": "images/sourdough.jpg",
+    "description": "Slow-fermented loaf with a crisp crust."
+  },
+  {
+    "id": 6,
+    "name": "Whole Wheat Bread",
+    "category": "Bread",
+    "price": 350,
+    "image": "images/wheat-bread.jpg",
+    "description": "Soft, wholesome bread for everyday sandwiches."
+  },
+  {
+    "id": 7,
+    "name": "Chocolate Chip Cookies",
+    "category": "Cookies",
+    "price": 400,
+    "image": "images/choc-cookies.jpg",
+    "description": "Six chewy cookies with melted chocolate chunks."
+  },
+  {
+    "id": 8,
+    "name": "Oatmeal Raisin Cookies",
+    "category": "Cookies",
+    "price": 380,
+    "image": "images/oat-cookies.jpg",
+    "description": "Six oat cookies with plump raisins and cinnamon."
+  }
+]
