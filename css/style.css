@@ -346,3 +346,9 @@ textarea:focus {
 #top-btn.show {
   display: block;
 }
+/* Current page link */
+nav a[aria-current="page"] {
+  color: var(--primary);
+  font-weight: 600;
+  border-bottom: 2px solid var(--primary);
+}
