@@ -352,3 +352,12 @@ nav a[aria-current="page"] {
   font-weight: 600;
   border-bottom: 2px solid var(--primary);
 }
+/* Card hover */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
